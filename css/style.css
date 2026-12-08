@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 16px;
+  background: #fff;
+  color: #000;
+  font-family: sans-serif;
+}
+
+.car-inner {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  background: #fff;
+}
+
+.car-inner h1 {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.car-inner label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.car-inner select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+
+.car-inner select:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.car-inner .status {
+  min-height: 20px;
+  margin: 10px 0 0;
+}
+
+.car-inner .status--error {
+  font-weight: 600;
+}
+
+.car-inner .car-info {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #000;
+}
+
+.car-inner .car-info p {
+  margin: 0 0 10px;
+}
+
+.car-inner .car-info p:last-child {
+  margin-bottom: 0;
+}

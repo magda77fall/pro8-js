@@ -1,0 +1,14 @@
+{
+  "cars": [
+    {
+      "brand": "BMW",
+      "model": "M5",
+      "price": 51000
+    },
+    {
+      "brand": "Volvo",
+      "model": "V90",
+      "price": 61000
+    }
+  ]
+}
